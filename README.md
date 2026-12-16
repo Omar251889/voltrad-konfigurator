@@ -17,7 +17,7 @@ besteht, landet in der GitHub Container Registry.
 Selbst starten, wenn Docker läuft:
 
 ```bash
-docker run -d -p 8080:8080 -e ADMIN_PASSWORT=geheim ghcr.io/EUER-NAME/voltrad-konfigurator:3.1
+docker run -d -p 8080:8080 -e ADMIN_PASSWORT=geheim ghcr.io/EUER-NAME/voltrad-konfigurator:3.2
 ```
 
 Danach im Browser: <http://localhost:8080>
